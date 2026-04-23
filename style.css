@@ -1,0 +1,115 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body with background image */
+body {
+    background: url("../background.png") no-repeat center center/cover;
+    color: rgb(41, 210, 225);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(0, 0, 50, 0.7); /* dark blue transparent */
+}
+
+/* Logo image */
+header img {
+    border-radius: 10px;
+}
+
+/* Navigation */
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #00c3ff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header ul li a:hover {
+    color: white;
+}
+
+/* Main section */
+main {
+    text-align: center;
+    margin-top: 150px;
+}
+
+/* Heading text */
+main p {
+    font-size: 40px;
+    font-weight: bold;
+    color: #00c3ff;
+    margin-bottom: 30px;
+    animation: slideText 3s infinite alternate;
+}
+
+/* Search box */
+.search {
+    display: inline-flex;
+    background: rgba(0, 0, 80, 0.6);
+    padding: 10px;
+    border-radius: 30px;
+}
+
+/* Input */
+.search input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    width: 300px;
+    border-radius: 20px;
+}
+
+/* Button */
+.search button {
+    padding: 10px 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.search button:hover {
+    background: #00c3ff;
+}
+
+/* Footer */
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: rgba(0, 0, 50, 0.7);
+}
+
+/* Animation */
+@keyframes slideText {
+    from {
+        transform: translateX(-50px);
+        opacity: 0.5;
+    }
+    to {
+        transform: translateX(50px);
+        opacity: 1;
+    }
+}

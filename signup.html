@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms in html</title>
+</head>
+<body><style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4b5ec8, #dd2476);
+}
+
+/* Form Card */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    width: 350px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input Box */
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 10px 35px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* Icons */
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 12px;
+}
+
+/* Floating label */
+.input-box label {
+    position: absolute;
+    left: 35px;
+    top: 10px;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+/* Animation */
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.input-box textarea:focus ~ label,
+.input-box textarea:valid ~ label {
+    top: -10px;
+    font-size: 12px;
+    color: #ffd700;
+}
+
+/* Gender */
+.gender-box {
+    margin-bottom: 15px;
+}
+
+.radio-group label {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Checkbox */
+.checkbox-box {
+    margin-bottom: 15px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #ff512f, #f09819);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+</style>
+    
+    <form action="submit.php">
+    <div>
+        <label for="name">name</label>
+        <input id="name" type="text" placeholder="Enter your name"><br>
+        <label for="email">email</label>
+        <input id="email" type="email" placeholder="Enter email adress"><br>
+        <label for="phone">phone</label>
+        <input id="phone" type="tel" placeholder="enter phone number"><br>
+    </div>
+    <div>
+        <input id="male" type="radio" name="gender" value="male">
+        <label for="male">male</label>
+        
+        <input id="female" type="radio" name="gender" value="female">
+        <label for="female">female</label>
+
+        <input id="other" type="radio" name="gender" value="other">
+        <label for="other">other</label>
+
+    </div>
+    <div>
+        <input id="terms" type="checkbox" >
+       <label for="terms">I agree all your terms and coditions</label>
+    </div>
+    <div>
+       <label for="comments">enter your thoughts</label><br>
+       <textarea name="comments" id="enter your  comments" rows="4"></textarea>
+    </div>
+    <div>
+        <button type="submit">submit</button>
+    </div>      
+    </form>
+    
+</body>
+</html>
